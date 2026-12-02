@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harness Syslog | Tony Montana</title>
+<meta name="description" content="합성 로그 18건과 Prusa 매뉴얼을 연결하는 에이전트 하네스의 적용 과정과 검증.">
+<link rel="canonical" href="https://tonymontana12345.github.io/projects/harness-syslog/">
+<meta property="og:title" content="Harness Syslog | Tony Montana">
+<meta property="og:description" content="합성 로그 18건과 Prusa 매뉴얼을 연결하는 에이전트 하네스의 적용 과정과 검증.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tonymontana12345.github.io/projects/harness-syslog/">
+<meta name="theme-color" content="#163e29">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css?v=20261202">
+<script src="/script.js?v=20261202" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main" data-en="Skip to content">본문으로 이동</a>
+<div id="portfolio-direction" data-page="harness"><div class="p-shell">
+<header class="p-header">
+      <a class="p-brand" aria-label="Tony Montana home" href="/"><span class="p-monogram">TM</span>Tony Montana</a>
+      <nav class="p-nav" aria-label="Primary navigation">
+        <a class="p-plain" href="/#p-work">Projects</a>
+        <a class="p-plain p-nav-about" href="/#p-about">Experience</a>
+        <a class="p-plain" href="/#contact">Contact</a>
+        <div class="p-languages" aria-label="Language"><button data-language="ko" aria-pressed="true">KO</button><button data-language="en" aria-pressed="false">EN</button></div>
+      </nav>
+    </header>
+<main id="main">
+<article class="project-detail"><div class="p-breadcrumb"><a href="/" data-en="Portfolio home">포트폴리오 홈</a><span>/</span><span>Harness Syslog</span></div><div class="p-detail-title"><div><div class="p-eyebrow">HARNESS SYSLOG / AGENT ENGINEERING</div><h1  data-en="Find the fault.&lt;br&gt;Connect the evidence.">오류를 찾고,<br>근거를 연결합니다.</h1><p  data-en="An agent harness investigating synthetic equipment logs alongside the Prusa manual.">합성 장비 로그와 Prusa 매뉴얼을 함께 조사하는 에이전트 하네스.</p></div></div><div class="p-detail-grid"><div class="p-fact"><strong>3회</strong><p  data-en="Occurrences of one synthetic error · 600-second query window">같은 합성 오류의 반복 · 600초 조회 창</p></div><div class="p-fact"><strong>18 logs</strong><p  data-en="Context logs linked to manual evidence">사고 전후 로그와 매뉴얼 근거 연결</p></div></div><section class="case-section" id="case"><div class="p-eyebrow">ACTUAL PROJECT OUTPUT</div><h2  data-en="When FAN_RPM_LOW repeats">FAN_RPM_LOW가 반복될 때</h2><p  data-en="In this synthetic case, the same error occurs three times on COREONE-L-01 on September 20, 2026. The agent investigates 18 context logs (IDs 19–36) and connects them to the manual’s fan inspection guidance.">2026-09-20, COREONE-L-01에서 같은 오류가 세 차례 발생한 합성 사례입니다. 에이전트는 오류 전후 로그 18건(ID 19–36)을 조사하고, 매뉴얼의 팬 점검 절차와 연결합니다.</p><div class="table-scroll"><table class="case-table"><thead><tr><th scope="col" data-en="Time">시각</th><th scope="col" data-en="Log ID">로그 ID</th><th scope="col" data-en="Fan speed">팬 회전수</th></tr></thead><tbody><tr><td  data-en="09:05:00">09:05:00</td><td  data-en="#26">#26</td><td  data-en="1,320 rpm">1,320 rpm</td></tr><tr><td  data-en="09:07:30">09:07:30</td><td  data-en="#30">#30</td><td  data-en="980 rpm">980 rpm</td></tr><tr><td  data-en="09:09:10">09:09:10</td><td  data-en="#33">#33</td><td  data-en="0 rpm">0 rpm</td></tr></tbody></table></div><a class="p-link" href="https://github.com/Tonymontana12345/Harness_syslog/blob/main/examples/sample-incident-report.md" target="_blank" rel="noopener noreferrer">Sample incident report</a></section><section class="case-section" id="harness"><h2  data-en="How the harness coordinates an investigation">하네스가 조사를 진행하는 방식</h2><div class="step-grid"><div><h3  data-en="Find recurring errors">반복 오류 조회</h3><p  data-en="The SQL log MCP narrows the investigation by time, error code, and recurrence.">SQL 로그 MCP가 기간·오류 코드·반복 횟수로 대상을 좁힙니다.</p></div><div><h3  data-en="Retrieve evidence">문서 근거 수집</h3><p  data-en="The manual RAG MCP retrieves relevant pages. This case uses Fan Error on p.64 and Error Screens on p.60 of v1.01.">매뉴얼 RAG MCP가 관련 페이지를 검색합니다. 이 사례는 v1.01의 p.64 Fan Error와 p.60 Error Screens를 사용합니다.</p></div><div><h3  data-en="Separate roles and procedures">역할과 절차 분리</h3><p  data-en="The incident-analyst agent and skills define the investigation procedure, separating log facts, manual guidance, and inferences.">incident-analyst 에이전트와 스킬에 조사 절차를 정의하고 로그 사실·매뉴얼 내용·추정을 나누어 기록합니다.</p></div><div><h3  data-en="Validate the output">출력 근거 검증</h3><p  data-en="Hooks check required evidence. Readers can trace the resulting report back to log IDs and manual pages.">Hook이 필수 근거를 확인합니다. 결과 보고서에서 로그 ID와 매뉴얼 페이지를 역추적할 수 있습니다.</p></div></div></section><section class="case-section" id="scope"><h2  data-en="Verified scope &amp; remaining work">확인한 범위와 다음 과제</h2><p  data-en="The synthetic case verifies the flow from recurrence queries to an evidence-linked inspection report. FAN_RPM_LOW is a project-defined code, not a real equipment incident or an official Prusa error code.">반복 조회부터 근거를 포함한 점검 보고서 작성까지 합성 사례로 확인했습니다. FAN_RPM_LOW는 프로젝트가 만든 코드이며 실제 장비 장애나 공식 Prusa 오류 코드가 아닙니다.</p><p class="case-note" data-en="The system uses a Claude Code host and external embedding/translation APIs. Offline operation, continuous real-time monitoring, and equipment commands are outside the verified scope.">Claude Code 호스트와 외부 임베딩·번역 API를 사용합니다. 폐쇄망 운영, 실시간 상시 감시, 장비 제어 명령 실행은 현재 검증 범위에 포함하지 않습니다.</p></section><section class="case-section" id="sources"><div class="p-eyebrow">SOURCES & SCOPE</div><h2  data-en="Sources &amp; actual scope">공식 출처와 실제 사용 범위</h2><div class="source-grid"><div class="source-card"><a class="p-link" href="https://github.com/Tonymontana12345/Harness_syslog" target="_blank" rel="noopener noreferrer">Synthetic equipment logs</a><p  data-en="Project-generated synthetic logs are used for SQL queries and incident context.">프로젝트가 생성한 합성 로그를 SQL 조회와 사고 맥락 구성에 사용합니다.</p></div><div class="source-card"><a class="p-link" href="https://help.prusa3d.com/downloads/core-one-l" target="_blank" rel="noopener noreferrer">Prusa · CORE One L manual</a><p  data-en="Used version: v1.01, pp.64 and 60, which may differ from the current download. The PDF is not redistributed in the repository.">사용 버전 v1.01 · p.64, p.60. 공식 다운로드 페이지의 최신 버전과 구분합니다. PDF 원문은 저장소에 재배포하지 않습니다.</p></div></section></article>
+</main>
+<footer class="p-footer"><span>© 2026 Tony Montana</span><a href="mailto:goodhelpus@gmail.com">goodhelpus@gmail.com</a><a href="https://github.com/Tonymontana12345" target="_blank" rel="noopener noreferrer">GitHub</a></footer>
+</div></div>
+</body>
+</html>

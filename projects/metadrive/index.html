@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MetaDrive | Tony Montana</title>
+<meta name="description" content="SAC 커리큘럼과 TD3·SAC 앙상블의 맵·시드별 주행 평가.">
+<link rel="canonical" href="https://tonymontana12345.github.io/projects/metadrive/">
+<meta property="og:title" content="MetaDrive | Tony Montana">
+<meta property="og:description" content="SAC 커리큘럼과 TD3·SAC 앙상블의 맵·시드별 주행 평가.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tonymontana12345.github.io/projects/metadrive/">
+<meta name="theme-color" content="#163e29">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css?v=20261202">
+<script src="/script.js?v=20261202" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main" data-en="Skip to content">본문으로 이동</a>
+<div id="portfolio-direction" data-page="metadrive"><div class="p-shell">
+<header class="p-header">
+      <a class="p-brand" aria-label="Tony Montana home" href="/"><span class="p-monogram">TM</span>Tony Montana</a>
+      <nav class="p-nav" aria-label="Primary navigation">
+        <a class="p-plain" href="/#p-work">Projects</a>
+        <a class="p-plain p-nav-about" href="/#p-about">Experience</a>
+        <a class="p-plain" href="/#contact">Contact</a>
+        <div class="p-languages" aria-label="Language"><button data-language="ko" aria-pressed="true">KO</button><button data-language="en" aria-pressed="false">EN</button></div>
+      </nav>
+    </header>
+<main id="main">
+<article class="project-detail"><div class="p-breadcrumb"><a href="/" data-en="Portfolio home">포트폴리오 홈</a><span>/</span><span>MetaDrive</span></div><div class="p-detail-title"><div><div class="p-eyebrow">METADRIVE / REINFORCEMENT LEARNING</div><h1  data-en="Learn to drive.&lt;br&gt;Evaluate by scenario.">주행을 학습하고,<br>조건별로 평가합니다.</h1><p  data-en="Simulator experiments using a SAC curriculum and a TD3–SAC ensemble.">SAC 커리큘럼과 TD3·SAC 앙상블을 활용한 시뮬레이터 실험.</p></div></div><div class="p-detail-grid"><div class="p-fact"><strong>79%</strong><p  data-en="Mean scenario-based ensemble success rate">시나리오 기반 앙상블 평균 성공률</p></div><div class="p-fact"><strong>4 × 5 × 5</strong><p  data-en="Maps × seeds × episodes per combination">맵 × 시드 × 조합당 평가 횟수</p></div></div><section class="case-section" id="learning"><h2  data-en="SAC training &amp; policy combination">SAC 학습과 정책 결합</h2><p  data-en="A six-stage SAC curriculum increases driving difficulty while supporting replay-buffer persistence. The ensemble experiment combines TD3 and SAC policies based on the scenario.">6단계 SAC 커리큘럼으로 주행 난이도를 높여 학습하고, 리플레이 버퍼를 저장·복원합니다. 앙상블 실험에서는 TD3와 SAC 정책을 시나리오에 따라 결합합니다.</p><p  data-en="The 79% result comes from a saved scenario_based evaluation using td3_tsco_map_500k and sac_stage4_final.">79%는 scenario_based 전략의 저장된 평가 결과입니다. TD3 모델 td3_tsco_map_500k와 SAC 모델 sac_stage4_final을 사용했습니다.</p></section><section class="case-section" id="evaluation"><h2  data-en="Inspect results by map">맵별 결과를 함께 확인합니다</h2><div class="table-scroll"><table class="case-table"><thead><tr><th scope="col" data-en="Map">맵</th><th scope="col" data-en="Episodes">평가 횟수</th><th scope="col" data-en="Success rate">성공률</th></tr></thead><tbody><tr><td  data-en="TSCO">TSCO</td><td  data-en="25">25</td><td  data-en="96%">96%</td></tr><tr><td  data-en="CSTO">CSTO</td><td  data-en="25">25</td><td  data-en="68%">68%</td></tr><tr><td  data-en="OSCT">OSCT</td><td  data-en="25">25</td><td  data-en="68%">68%</td></tr><tr><td  data-en="SCTO">SCTO</td><td  data-en="25">25</td><td  data-en="84%">84%</td></tr></tbody></table></div><p  data-en="Five episodes per map/seed pair, across seeds 2679, 3286, 4657, 5012, and 9935: 100 episodes total.">시드 2679·3286·4657·5012·9935에서 맵·시드 조합당 5회, 총 100회 평가했습니다.</p><a class="p-link" href="https://github.com/Tonymontana12345/RL_project_metadrivers/blob/metadrivers_local/Ensemble_LJH/highway_project_Ensemble/results/Scenario_Result/ensemble_evaluation.json" target="_blank" rel="noopener noreferrer">Saved evaluation JSON</a><p class="case-note" data-en="The random-map SAC experiments and this ensemble evaluation use different conditions. The 79% result is not a claim about every unseen road or real vehicles.">랜덤 맵 SAC 실험과 이 앙상블 평가의 실행 조건은 다릅니다. 79%를 모든 미학습 도로나 실제 차량의 성능으로 확대 해석하지 않습니다.</p></section><figure class="project-figure"><img src="/assets/metadrive-dashboard.png" alt="MetaDrive ensemble evaluation dashboard" loading="lazy"><figcaption  data-en="Ensemble evaluation view from the project">프로젝트의 앙상블 평가 화면</figcaption></figure><section class="case-section" id="sources"><div class="p-eyebrow">SOURCES & SCOPE</div><h2  data-en="Sources &amp; actual scope">공식 출처와 실제 사용 범위</h2><div class="source-grid"><div class="source-card"><a class="p-link" href="https://metadrive-simulator.readthedocs.io/en/latest/" target="_blank" rel="noopener noreferrer">MetaDrive · official documentation</a><p  data-en="Training and evaluation run in the MetaDrive simulator. The evaluation record specifies maps, seeds, and policies.">학습·평가는 MetaDrive 시뮬레이션 환경에서 수행했습니다. 사용 맵·시드와 정책 조건은 위 평가 기록에 명시했습니다.</p></div><div class="source-card"><a class="p-link" href="https://github.com/Tonymontana12345/RL_project_metadrivers" target="_blank" rel="noopener noreferrer">Experiment configuration & code</a><p  data-en="SAC training, ensemble strategies, run configuration, and evaluation outputs. Default branch: metadrivers_local.">SAC 학습 코드, 앙상블 전략, 실행 설정과 평가 결과. 기본 브랜치는 metadrivers_local입니다.</p></div></section></article>
+</main>
+<footer class="p-footer"><span>© 2026 Tony Montana</span><a href="mailto:goodhelpus@gmail.com">goodhelpus@gmail.com</a><a href="https://github.com/Tonymontana12345" target="_blank" rel="noopener noreferrer">GitHub</a></footer>
+</div></div>
+</body>
+</html>

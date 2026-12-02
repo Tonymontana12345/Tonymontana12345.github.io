@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MetroPT-3 | Tony Montana</title>
+<meta name="description" content="같은 이벤트의 09:20·09:50 보고서와 실제 센서값을 비교하는 시계열 이상탐지 사례.">
+<link rel="canonical" href="https://tonymontana12345.github.io/projects/metropt-3/">
+<meta property="og:title" content="MetroPT-3 | Tony Montana">
+<meta property="og:description" content="같은 이벤트의 09:20·09:50 보고서와 실제 센서값을 비교하는 시계열 이상탐지 사례.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tonymontana12345.github.io/projects/metropt-3/">
+<meta name="theme-color" content="#163e29">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css?v=20261202">
+<script src="/script.js?v=20261202" defer></script>
+<script src="/metro.js?v=20261202" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main" data-en="Skip to content">본문으로 이동</a>
+<div id="portfolio-direction" data-page="metro"><div class="p-shell">
+<header class="p-header">
+      <a class="p-brand" aria-label="Tony Montana home" href="/"><span class="p-monogram">TM</span>Tony Montana</a>
+      <nav class="p-nav" aria-label="Primary navigation">
+        <a class="p-plain" href="/#p-work">Projects</a>
+        <a class="p-plain p-nav-about" href="/#p-about">Experience</a>
+        <a class="p-plain" href="/#contact">Contact</a>
+        <div class="p-languages" aria-label="Language"><button data-language="ko" aria-pressed="true">KO</button><button data-language="en" aria-pressed="false">EN</button></div>
+      </nav>
+    </header>
+<main id="main">
+<section id="p-metro" aria-label="MetroPT-3 상세">
+        <div class="p-breadcrumb"><a data-en="Portfolio home" href="/">포트폴리오 홈</a><span>/</span><span>MetroPT-3</span></div>
+        <div class="p-detail-title m-title"><div><div class="p-eyebrow">CASE STUDY / METROPT-3</div><h1 data-en="One event.<br><span>A clearer picture over time.</span>">같은 이벤트,<br><span>더 선명해지는 근거.</span></h1><p data-en="Detect an anomaly, follow it across reports, and inspect the measurements behind it. A time-series investigation system for an air production unit.">이상을 탐지하고, 보고서 사이의 이벤트를 추적하고,<br>그 판단에 사용된 센서 근거를 조사하는 시스템.</p></div><div class="m-project-mark"><span>APU</span><small>AIR PRODUCTION UNIT</small><div class="m-mark-rule"></div><small>CNN AUTOENCODER<br>COMP · LANGGRAPH</small></div></div>
+        <div class="p-actions metro-links"><a class="p-link" href="https://github.com/Tonymontana12345/MetroPT-3" target="_blank" rel="noopener noreferrer">GitHub · MetroPT-3</a></div><div class="m-case-label"><span class="p-eyebrow">ACTUAL REPORT / 2020.05.30</span><span data-en="A saved execution, available to inspect">실제 실행 기록으로 살펴보기</span></div>
+        <p class="case-note" data-en="This view compares a saved execution. Summary scores are the latest values in each report, not the selected event’s peak score.">아래는 저장된 실행 사례의 비교 화면입니다. 요약 점수는 각 보고서의 최근 값이며, 선택한 이벤트의 최고점이 아닙니다.</p><article class="m-report" aria-label="실제 보고서 비교">
+          <div class="m-report-head"><div><div class="m-event-id">EV-SCORE-20200530T091933</div><h2 data-en="An event that continues across reports.">보고서를 넘어 이어지는 이벤트.</h2></div><div class="m-switch" aria-label="보고서 선택"><button data-report="0920" aria-pressed="true"><span>09:20</span><small data-en="First observation">처음 확인한 기록</small></button><button data-report="0950" aria-pressed="false"><span>09:50</span><small data-en="Following report">다음 보고서의 기록</small></button></div></div>
+          <div class="m-report-body">
+            <div class="m-event-summary"><div class="m-summary-top"><span data-en="Cumulative time at score ≥80">보정점수 80점 이상 · 누적</span><span class="m-observe" data-en="Observe">관찰</span></div><div class="m-duration" id="p-duration-value" aria-live="polite">20<span>초</span></div><div class="m-event-state" id="m-event-state">마지막 관측까지 지속</div><div class="m-event-window" id="m-event-window">09:19:33 — 09:19:53</div><div class="m-observed-count" id="m-observed-count">센서 관측 3건</div></div>
+            <div class="m-score-summary"><div class="m-score-head"><span data-en="Report summary scores">보고서 요약 점수</span><span id="p-report-label">09:20 REPORT</span></div><div class="m-scores"><div><small data-en="CNN raw score">CNN 원점수</small><strong id="m-raw-score">84.24</strong></div><div><small data-en="Adjusted score">보정점수</small><strong id="m-adjusted-score">84.24</strong></div></div><div class="m-context"><span data-en="Applied COMP adjustment">적용된 COMP 보정</span><b>+0</b></div><div class="m-context"><span data-en="Report window">보고서 구간</span><b id="m-report-window">08:50–09:20</b></div><div class="m-context"><span data-en="Latest report measurement">보고서의 최근 측정 시각</span><b id="m-latest-time">09:19:53</b></div></div>
+          </div>
+          <div class="m-duration-explainer" id="m-duration-explainer">현재 보고서에서는 09:19:53까지의 관측 3건으로 20초 지속을 확인했습니다.</div>
+        </article>
+        <section class="p-detail-section m-evidence-section">
+          <div class="p-section-heading"><div><div class="p-eyebrow">INSPECT THE EVIDENCE</div><h2 data-en="What did the sensors show?">실제 센서에는 무엇이 보였을까.</h2><p class="p-section-sub" id="p-sensor-caption">선택한 이벤트의 센서 관측 · 09:20 보고서 기준</p></div><span class="m-data-label" data-en="SOURCE MEASUREMENTS">실측 데이터</span></div>
+          <div class="m-sensor-picker" aria-label="센서 선택">
+            <button data-sensor="01" aria-pressed="false"><span>TP2</span><small data-en="Compressor pressure · bar">압축기 압력 · bar</small><b id="m-reading-01">−0.012</b><em id="m-outlier-01">이탈 0/3건</em></button>
+            <button data-sensor="02" aria-pressed="false"><span>Motor_current</span><small data-en="Motor current · A">모터 전류 · A</small><b id="m-reading-02">3.78</b><em id="m-outlier-02">이탈 0/3건</em></button>
+            <button data-sensor="03" aria-pressed="false"><span>Oil_temperature</span><small data-en="Oil temperature · °C">오일 온도 · °C</small><b id="m-reading-03">69.35</b><em id="m-outlier-03">이탈 0/3건</em></button>
+            <button data-sensor="04" aria-pressed="true"><span>DV_pressure</span><small data-en="Dryer pressure drop · bar">건조탑 압력 강하 · bar</small><b id="m-reading-04">−0.02</b><em id="m-outlier-04">이탈 0/3건</em></button>
+          </div>
+          <div class="m-chart-panel">
+            <div class="m-chart-heading"><div><h3 id="m-chart-title">DV_pressure</h3><p id="m-chart-range">기준 범위 −0.028 ~ −0.02 bar · COMP/DV 1/0</p></div><div class="m-chart-legend"><span><i class="m-key-actual"></i><span data-en="Observed">실측값</span></span><span><i class="m-key-median"></i><span data-en="Median">중앙값</span></span><span><i class="m-key-range"></i><span data-en="Reference 95%">기준 95%</span></span></div></div>
+            <div class="m-chart-plot" id="m-chart-plot" aria-label="선택 센서의 실제 시계열과 기준 범위"></div>
+            <div class="m-chart-result" id="m-chart-result" aria-live="polite"></div>
+            <details class="m-values"><summary data-en="Inspect exact measurements">원본 측정값 펼쳐보기</summary><table class="m-values-table"><thead><tr><th data-en="Time">측정 시각</th><th data-en="Observed">실측값</th><th data-en="Median">기준 중앙값</th><th data-en="Range">범위 확인</th></tr></thead><tbody id="m-values-body"></tbody></table></details>
+          </div>
+          <p class="m-reference-note" data-en="Reference: April 1–10, 2020 · Middle 95% under the same valve state. Median is matched by elapsed time since transition. Sensor cards show the final measurement in the selected event window.">비교 기준: 2020년 4월 1–10일, 같은 밸브 상태의 가운데 95%. 중앙값은 상태 전환 후 경과시간대로 비교합니다. 센서 카드에는 선택한 이벤트 구간의 마지막 실측값을 표시합니다.</p>
+        </section>
+        <section class="p-detail-section"><div class="p-eyebrow">ENGINEERING / DETECT → REPORT → INSPECT</div><h2 data-en="A traceable path from sensors to reports.">센서에서 보고서까지 이어지는 과정.</h2><div class="p-pipeline"><div class="p-node"><span>DETECT</span><h3>CNN Autoencoder</h3><p data-en="60 observations · about 10 minutes">관측 60개 · 약 10분 입력</p></div><div class="p-node"><span>ADJUST</span><h3 data-en="COMP correction">COMP 보정</h3><p data-en="Inspection flag: +10 · capped at 100">점검 시 +10점 · 최대 100점</p></div><div class="p-node"><span>REPORT</span><h3 data-en="Track the event">이벤트 지속시간</h3><p data-en="Distinguish cumulative and visible windows">누적 구간과 보고서 표시 구간 구분</p></div><div class="p-node"><span>INSPECT</span><h3 data-en="Evidence lookup">센서 근거 조회</h3><p data-en="LangGraph lookup tools">LangGraph 조회 도구</p></div></div><div class="m-model-notes"><span data-en="Train: Feb 1–Mar 31, 2020">학습: 2020.02.01–03.31</span><span data-en="Validation: Apr 1–10, 2020">검증: 2020.04.01–04.10</span><span data-en="Scores indicate anomaly candidates, not failure probability.">점수는 점검이 필요한 이상 후보를 나타냅니다.</span></div></section>
+        <section class="case-section" id="score-rules"><div class="p-eyebrow">MODEL & RULES</div><h2  data-en="How to interpret scores and alerts">점수와 경보를 해석하는 기준</h2><p  data-en="The model takes 60 observations from four sensors. The distance of CNN features from normal centers is converted into a percentile of the April calibration distribution. A score of 80 is not an 80% failure probability.">네 센서의 관측 60행을 입력하고, CNN 특징이 정상 중심에서 떨어진 거리를 4월 검증 분포의 백분위 점수로 바꿉니다. 80점은 고장 확률 80%를 뜻하지 않습니다.</p><div class="table-scroll"><table class="case-table"><thead><tr><th scope="col" data-en="Rule">판정</th><th scope="col" data-en="Implemented condition">구현한 조건</th></tr></thead><tbody><tr><td  data-en="COMP inspection">COMP 점검</td><td  data-en="If all four readings remain unchanged for over 600 seconds with at least two COMP transitions, add 10 points, capped at 100.">네 센서값이 600초 초과로 동일하고 COMP가 2회 이상 전환되면 +10점, 최대 100점.</td></tr><tr><td  data-en="Caution">주의</td><td  data-en="A new CNN score confirms ≥80 for at least 180 seconds, or the COMP inspection condition is met.">80점 이상이 180초 이상 지속된 것을 새 CNN 점수에서 확인하거나 COMP 점검 조건 충족.</td></tr><tr><td  data-en="Alert">경보</td><td  data-en="A new CNN score confirms ≥95 for more than 600 seconds.">95점 이상이 600초 초과 지속된 것을 새 CNN 점수에서 확인.</td></tr><tr><td  data-en="Observe">관찰</td><td  data-en="No caution or alert in the report window, with at least three separate runs at ≥80.">보고서 구간에 주의·경보가 없고, 80점 이상 연속 구간이 3개 이상.</td></tr></tbody></table></div><p class="case-note" data-en="The raw valve state COMP=1, DV_eletric=0 is separate from the COMP inspection flag. The adjustment actually applied in both reports is +0.">예시의 밸브 상태 COMP=1·DV_eletric=0과 COMP 점검 플래그는 별개입니다. 두 보고서에 실제 적용된 보정은 +0입니다.</p></section><section class="p-detail-section"><div class="p-eyebrow">ENGINEERING NOTES</div><h2 data-en="Go deeper into the decisions.">설계와 구현을 더 깊이.</h2><div class="p-docs"><a class="p-doc" href="https://github.com/Tonymontana12345/MetroPT-3#architecture" target="_blank" rel="noopener noreferrer"><h3 data-en="SW architecture">SW 아키텍처</h3><p data-en="Components and data flow">구성요소와 데이터 흐름</p></a><a class="p-doc" href="https://github.com/Tonymontana12345/MetroPT-3/blob/main/docs/reference.md" target="_blank" rel="noopener noreferrer"><h3 data-en="Developer reference">개발자 레퍼런스</h3><p data-en="Scoring rules and tool contracts">계산 규칙과 조회 도구의 입출력</p></a><a class="p-doc" href="https://github.com/Tonymontana12345/MetroPT-3/blob/main/개발일지.md" target="_blank" rel="noopener noreferrer"><h3 data-en="Development journal">개발 일지</h3><p data-en="Experiments and design changes">실험과 설계 변경의 기록</p></a></div></section>
+        <div class="p-scope"><div><strong data-en="Implemented">현재 구현</strong><span data-en="Anomaly detection · Inspection reports · Sensor evidence · LangGraph lookup tools">이상탐지 · 점검 보고서 · 센서 근거 조회 · LangGraph 조회 도구</span></div><div><strong data-en="Next development">후속 개발</strong><span data-en="Failure-time prediction · Local LLM Q&A">미래 고장 시점 예측 · 로컬 LLM 질의응답</span></div></div>
+        <section class="case-section" id="sources"><div class="p-eyebrow">SOURCES & SCOPE</div><h2  data-en="Sources &amp; actual scope">공식 출처와 실제 사용 범위</h2><div class="source-grid"><div class="source-card"><a class="p-link" href="https://doi.org/10.24432/C5VW3R" target="_blank" rel="noopener noreferrer">UCI MetroPT-3 · DOI</a><p  data-en="Davari, Veloso, Ribeiro, Gama (2021) · CC BY 4.0. CNN inputs: TP2, Motor_current, Oil_temperature, DV_pressure. Valve states support adjustment and sensor comparison.">Davari, Veloso, Ribeiro, Gama (2021) · CC BY 4.0. CNN 입력은 TP2·Motor_current·Oil_temperature·DV_pressure. 밸브 상태는 보정과 센서 비교에 사용합니다.</p></div><div class="source-card"><a class="p-link" href="https://github.com/Tonymontana12345/MetroPT-3" target="_blank" rel="noopener noreferrer">Project · data usage</a><p  data-en="Training: Feb 1–Mar 31, 2020; validation: Apr 1–10; inspection: Apr 11 onward. The original CSV is excluded from Git and obtained from UCI. This page displays only the case’s 13 observations.">학습: 2020.02.01–03.31 · 검증: 04.01–04.10 · 점검: 04.11 이후. 원본 CSV는 Git에 올리지 않고 공식 출처에서 받습니다. 이 페이지는 사례의 13개 관측만 표시합니다.</p></div></section></section>
+</main>
+<footer class="p-footer"><span>© 2026 Tony Montana</span><a href="mailto:goodhelpus@gmail.com">goodhelpus@gmail.com</a><a href="https://github.com/Tonymontana12345" target="_blank" rel="noopener noreferrer">GitHub</a></footer>
+</div></div>
+</body>
+</html>

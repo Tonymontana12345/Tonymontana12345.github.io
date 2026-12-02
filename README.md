@@ -1,34 +1,50 @@
-# Tony Montana GitHub Portfolio
+# Tony Montana · AI & Systems portfolio
 
-개인 프로젝트 중심의 정적 포트폴리오입니다. 별도의 빌드 과정 없이 GitHub Pages에 배포할 수 있습니다.
+Live portfolio: https://tonymontana12345.github.io/
 
-## 로컬 미리보기
+Buildless HTML, CSS, and JavaScript, published by GitHub Pages from `main`.
+No installation or build is required. Korean is the default; the KO/EN control
+persists the visitor's selection locally. A URL may also specify `?lang=en`.
 
-```bash
-python3 -m http.server 4174
-```
+## Pages
 
-브라우저에서 `http://localhost:4174`를 엽니다.
+- `/`: introduction, six technology selectors, four engineering projects,
+  Ho-Ya, professional background, and contact.
+- `/projects/harness-syslog/`: synthetic log investigation and manual evidence.
+- `/projects/metropt-3/`: saved 09:20/09:50 report comparison and four sensor traces.
+- `/projects/bearing-kd/`: teacher LoRA, student head distillation, and Pi ONNX verification.
+- `/projects/metadrive/`: SAC/ensemble evaluation with explicit maps, seeds, and episode counts.
+- `/projects/ho-ya/`: medication-information RAG and safety scenarios.
 
-## GitHub Pages 배포
+`styles.css` is shared. `script.js` implements the language and technology controls.
+`metro.js` contains the fixed, previously observed case values and chart renderer;
+it does not connect to a live dashboard or run a model. Project text and source
+links are present in HTML for direct navigation and reading without JavaScript.
 
-1. GitHub에서 새 저장소를 만듭니다.
-2. 이 폴더의 파일을 저장소 `main` 브랜치에 올립니다.
-3. 저장소의 `Settings → Pages`로 이동합니다.
-4. `Deploy from a branch`를 선택합니다.
-5. Branch를 `main`, 폴더를 `/(root)`로 지정하고 저장합니다.
+## MetroPT-3 evidence and data boundaries
 
-배포 주소는 일반적으로 다음 형식입니다.
+Source: Davari, N., Veloso, B., Ribeiro, R., & Gama, J. (2021).
+MetroPT-3 Dataset. UCI Machine Learning Repository.
+https://doi.org/10.24432/C5VW3R — CC BY 4.0.
 
-```text
-https://사용자명.github.io/저장소명/
-```
+The original CSV is not included. The portfolio only embeds the 13 measurements
+from event `EV-SCORE-20200530T091933` observed in the actual project dashboard.
+The 09:20 report exposes only its first three observations (20 seconds);
+the 09:50 report exposes 13 observations (119 seconds cumulative, 92 seconds
+inside that report's window). Summary scores belong to each report's latest
+measurement and are not the event's peak. COMP valve state and COMP inspection
+adjustment are distinct. The example adjustment is zero.
 
-## 포함된 개인 프로젝트
+The architecture, developer reference, and development journal link to the
+[MetroPT-3 project](https://github.com/Tonymontana12345/MetroPT-3).
+Future failure-time prediction and local LLM Q&A are clearly marked as future work.
 
-- Harness Syslog
-- Ho-Ya
-- [Bearing KD Edge AI](https://github.com/Tonymontana12345/barring_studtuent_onnx)
-- MetaDrive SAC · Ensemble
+## Editing and checks
 
-프로젝트 수치와 설명은 이 작업공간의 README 및 포트폴리오 초안을 기준으로 작성했습니다.
+Edit the page HTML and shared styles/scripts directly. Keep Korean content and
+its `data-en` translation together. Keep verification conditions next to metrics.
+Check JavaScript syntax with `node --check script.js` and `node --check metro.js`.
+Before publishing, check all project links, both languages, both reports, the
+four sensor selections, keyboard focus, and narrow/wide layouts.
+
+Original assets retained in `assets/`; `.nojekyll` keeps Pages in static mode.

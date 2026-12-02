@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tonymontana12345.github.io/sitemap.xml
